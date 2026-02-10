@@ -1,0 +1,11 @@
+flowchart TD
+    A[Home / Dashboard] --> B[Open Notes Section]
+    B --> C[Click New Note]
+    C --> D[Note Editor Opens]
+    D --> E[Write Title & Content]
+    E --> F[Click Save]
+
+    F --> G{Save Successful?}
+    G -->|Yes| H[Update Notes List No Page Reload]
+    G -->|No| I[Show Error Message]
+    I --> D

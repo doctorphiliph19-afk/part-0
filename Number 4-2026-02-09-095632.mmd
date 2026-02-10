@@ -1,0 +1,26 @@
+flowchart TB
+    A@{ label: "Valentine's Day ❤️" } == Plan surprise ==> B("Go shopping 🎁")
+    B ==> C["What gift to choose?"]
+    C -- Romantic --> D["Flowers 🌹"]
+    C -. Special .-> E["Dinner Date 🍽️"]
+    C -- Big surprise --> F["Gift 🎀"]
+
+    A@{ shape: rect}
+    C@{ shape: cyl}
+    D@{ shape: hex}
+    E@{ shape: hex}
+    F@{ shape: hex}
+     D:::Rose
+     E:::Aqua
+    classDef Aqua stroke-width:1px, stroke-dasharray:none, stroke:#46EDC8, fill:#DEFFF8, color:#378E7A
+    classDef Rose stroke-width:1px, stroke-dasharray:none, stroke:#FF5978, fill:#FFDFE5, color:#8E2236
+    classDef Class_01 stroke:#D50000
+    style A stroke:#FF6D00
+    style B stroke:#FF6D00
+    style C stroke:#00C853
+    style D stroke:#2962FF
+    style E stroke:#2962FF
+    style F stroke:#D50000
+    linkStyle 2 stroke:#FFD600,fill:none
+    linkStyle 3 stroke:#D50000,fill:none
+    linkStyle 4 stroke:#D50000,fill:none

@@ -1,0 +1,20 @@
+---
+config:
+  layout: dagre
+---
+stateDiagram
+  direction LR
+  classDef Pine stroke-width:1px,stroke-dasharray:none,stroke:#254336,fill:#27654A,color:#FFFFFF;
+  classDef Rose stroke-width:1px,stroke-dasharray:none,stroke:#FF5978,fill:#FFDFE5,color:#8E2236;
+  classDef Aqua stroke-width:1px,stroke-dasharray:none,stroke:#46EDC8,fill:#DEFFF8,color:#378E7A;
+  classDef Sky stroke-width:1px,stroke-dasharray:none,stroke:#374D7C,fill:#E2EBFF,color:#374D7C;
+  Home --> LoveMessage:Open Message 💌
+  Home --> Gallery:View Memories 📸
+  Home --> DatePlan:Plan Date 🌹
+  LoveMessage --> Home
+  Gallery --> Home
+  DatePlan --> Home
+  class LoveMessage Pine
+  class Gallery Rose
+  class DatePlan Aqua
+  class Home Sky
